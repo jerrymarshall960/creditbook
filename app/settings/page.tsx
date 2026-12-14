@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { LogoMark } from "@/components/Logo";
 import {
   changePin,
   clearAllData,
@@ -63,11 +64,14 @@ export default function SettingsPage() {
 
   return (
     <div className="space-y-5">
-      <header>
-        <p className="text-xs font-semibold uppercase tracking-wider text-emerald-700">
-          CreditBook
-        </p>
-        <h1 className="text-xl font-bold text-slate-900">Settings</h1>
+      <header className="flex items-center gap-2.5">
+        <LogoMark className="h-9 w-9 shrink-0" />
+        <div>
+          <p className="text-[11px] font-semibold uppercase leading-none tracking-widest text-emerald-700">
+            CreditBook
+          </p>
+          <h1 className="mt-1 text-lg font-bold leading-tight text-slate-900">Settings</h1>
+        </div>
       </header>
 
       <form
