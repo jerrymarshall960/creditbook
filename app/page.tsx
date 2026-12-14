@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import CopyButton from "@/components/CopyButton";
+import { LogoMark } from "@/components/Logo";
 import {
   OVERDUE_AFTER_DAYS,
   balanceOf,
@@ -46,11 +47,16 @@ export default function HomePage() {
   return (
     <div className="space-y-5">
       <header className="flex items-center justify-between">
-        <div>
-          <p className="text-xs font-semibold uppercase tracking-wider text-emerald-700">
-            CreditBook
-          </p>
-          <h1 className="text-xl font-bold text-slate-900">{shopName}</h1>
+        <div className="flex min-w-0 items-center gap-2.5">
+          <LogoMark className="h-9 w-9 shrink-0" />
+          <div className="min-w-0">
+            <p className="text-[11px] font-semibold uppercase leading-none tracking-widest text-emerald-700">
+              CreditBook
+            </p>
+            <h1 className="mt-1 truncate text-lg font-bold leading-tight text-slate-900">
+              {shopName}
+            </h1>
+          </div>
         </div>
         <Link
           href="/add"

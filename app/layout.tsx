@@ -6,6 +6,7 @@ import BottomNav from "@/components/BottomNav";
 export const metadata: Metadata = {
   title: "CreditBook",
   description: "A digital deni book for small shops in Kenya.",
+  icons: { icon: "/icon.svg", apple: "/icon.svg" },
 };
 
 export const viewport: Viewport = {
