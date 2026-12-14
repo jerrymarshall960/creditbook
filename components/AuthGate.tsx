@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { retryLoad, signInWithPin, signOut, signUpWithPin, useAuth } from "@/lib/data";
+import { LogoMark } from "@/components/Logo";
 
 export default function AuthGate({ children }: { children: React.ReactNode }) {
   const router = useRouter();
@@ -37,6 +38,7 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
     return (
       <div className="flex min-h-dvh flex-col justify-center px-5 py-8">
         <div className="mb-6 text-center">
+          <LogoMark className="mx-auto mb-3 h-12 w-12" />
           <p className="text-xs font-semibold uppercase tracking-widest text-emerald-700">
             CreditBook
           </p>
